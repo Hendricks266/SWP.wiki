@@ -1,7 +1,6 @@
 This repo maintains [SWP](http://proasm.com/) by ProAsm. It only aims to fix outstanding issues and improve stability.
 
-Windows binaries:
-* [SWP 4.3.3 Beta 2](http://hendricks266.duke4.net/stuff/swp_433_beta2.7z) (includes SWPBUILD 1.3 Beta 1)
+Windows binaries: (see [Releases](https://github.com/Hendricks266/SWP/releases/))
 
 If you encounter any issues or crashes, please contact [Hendricks266](http://hendricks266.duke4.net/contact.php) with your SWP.log and swp.crash.log, or SWPBUILD.log and swpbuild.crash.log for the editor.
 
